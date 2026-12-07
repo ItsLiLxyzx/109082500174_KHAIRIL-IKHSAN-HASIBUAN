@@ -931,9 +931,9 @@ int main() {
 
 ##
 
-### Output Unguided 1 :
+### Output Unguided :
 
-##### Output 1
+##### Output
 ![Output1.png](img/Output1.png)
 
 Program ini dibuat untuk menerapkan struktur data Binary Search Tree (BST) secara modular menggunakan tiga file, yaitu file header, file implementasi, dan program utama. Program ini digunakan untuk mengerjakan Latihan 1 sampai 3.
